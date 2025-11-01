@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Odin Weather App</h1>
+
+      <div class="search-box">
+        <form action="">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Enter city name..."
+          />
+          <button id="search-btn" type="submit">Search</button>
+        </form>
+      </div>
+
+      <div class="weather-info">
+        <div class="location">
+          <h2 id="city-name">New Delhi</h2>
+          <img id="country-flag" alt="flag" />
+        </div>
+
+        <div class="weather-img">
+          <img id="weather-icon" alt="Weather Icon" />
+        </div>
+
+        <div class="temperature">
+          <h1 id="temp">27°C</h1>
+          <p id="description">smoke</p>
+        </div>
+
+        <div class="details">
+          <div class="detail-box">
+            <p>Cloud</p>
+            <i class="fa-solid fa-cloud"></i>
+            <span id="cloud">70%</span>
+          </div>
+          <div class="detail-box">
+            <p>Humidity</p>
+            <i class="fa-solid fa-droplet"></i>
+            <span id="humidity">60%</span>
+          </div>
+          <div class="detail-box">
+            <p>Pressure</p>
+            <i class="fa-solid fa-gauge"></i>
+            <span id="pressure">1013 hPa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
